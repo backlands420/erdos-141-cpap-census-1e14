@@ -1,0 +1,10 @@
+lo 67000000000000 hi 67500000000000 cnt 15703782793
+k 3 win 269336571 blk 251049352 first 67000000002731
+k 4 win 9166884 blk 9074877 first 67000000006631
+k 5 win 46549 blk 44367 first 67000006227613
+k 6 win 1091 blk 1091 first 67000268649071
+k 7 win 0 blk 0 first 0
+k 8 win 0 blk 0 first 0
+k 9 win 0 blk 0 first 0
+k 10 win 0 blk 0 first 0
+k 11 win 0 blk 0 first 0
